@@ -1,7 +1,0 @@
-# Whitelist: only Java sources and Markdown notes are tracked.
-# Everything else (IDE folders, .class files, .DS_Store, build output) is ignored.
-*
-!*/
-!*.java
-!*.md
-!.gitignore
