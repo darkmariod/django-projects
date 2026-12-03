@@ -1,0 +1,18 @@
+# Go build output
+/bin/
+*.test
+*.out
+coverage.*
+
+# Local secrets (SRI .p12 certificates, env files)
+*.p12
+*.pfx
+.env
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
